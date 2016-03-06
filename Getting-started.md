@@ -25,4 +25,13 @@ BDD
 npm install  protractor --save-dev
 ```
 
-##
+## Elementor
+helps you find selectors to use to select items 
+```bash
+npm install elementor -g
+
+# Start the server
+webdriver-manager start
+
+elementor http://localhost:8101
+```
